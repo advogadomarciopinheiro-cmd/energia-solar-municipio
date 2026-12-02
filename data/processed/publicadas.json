@@ -93,5 +93,10 @@
   "ibge": "3170206",
   "data": "30/11/2026",
   "origem": "noturno"
+ },
+ {
+  "ibge": "3509502",
+  "data": "01/12/2026",
+  "origem": "noturno"
  }
 ]
