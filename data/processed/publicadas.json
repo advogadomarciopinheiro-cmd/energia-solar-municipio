@@ -248,5 +248,10 @@
   "ibge": "2611101",
   "data": "31/12/2026",
   "origem": "noturno"
+ },
+ {
+  "ibge": "3305109",
+  "data": "01/01/2027",
+  "origem": "noturno"
  }
 ]
